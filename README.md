@@ -24,7 +24,7 @@ To push this project to your own GitHub repository:
    ```
 4. **Link your GitHub repository**:
    ```bash
-   git remote add origin https://github.com/ShorifulShanto/olipop.git
+   git remote add origin https://github.com/ShorifulShanto/olipop
    ```
 5. **Push to GitHub**:
    ```bash
