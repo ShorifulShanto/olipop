@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -131,7 +132,6 @@ export function ProductCollection() {
                 return (
                   <div key={product.id} className="group relative flex flex-col items-center sm:items-start">
                      <div className="aspect-square w-full max-w-[320px] rounded-[2.5rem] bg-neutral-950 border border-white/5 overflow-hidden p-6 mb-6 flex flex-col items-center justify-center group-hover:border-primary/40 transition-all duration-700 shadow-2xl relative">
-                        {/* Dynamic Glow Background */}
                         <div 
                           className="absolute inset-0 opacity-0 group-hover:opacity-15 transition-opacity duration-700 blur-[40px] pointer-events-none"
                           style={{ background: `radial-gradient(circle at center, ${accentColor} 0%, transparent 70%)` }}
@@ -377,7 +377,7 @@ export function Footer() {
           <div>
             <h4 className="text-[10px] font-bold text-white/20 uppercase tracking-[0.3em] mb-6">Connect</h4>
             <div className="flex gap-6 mt-2">
-               <a href="#" className="text-white/40 hover:text-primary transition-colors">
+               <a href="https://github.com/ShorifulShanto/olipop.git" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-primary transition-colors">
                  <Github size={20} />
                </a>
                <ul className="space-y-3 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
