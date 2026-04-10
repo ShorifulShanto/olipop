@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
-import { Star, Leaf, Waves, ShieldCheck, Droplets, Zap, Wind, Plus, Send, RefreshCw } from "lucide-react";
+import { Star, Leaf, Waves, ShieldCheck, Droplets, Zap, Wind, Plus, Send, RefreshCw, Github } from "lucide-react";
 import { flavors } from "@/lib/flavor-data";
 import Image from "next/image";
 import { useUser, useFirestore, useCollection, useMemoFirebase } from "@/firebase";
@@ -32,7 +32,7 @@ export function IngredientsSection() {
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {ingredients.map((item) => (
-            <div key={item.name} className="p-8 bg-black/40 rounded-2xl transition-all duration-500 group maroon-glow-border">
+            <div key={item.name} className="p-8 bg-black/40 rounded-2xl transition-all duration-500 group primary-glow-border">
               <div className="mb-4 text-primary transition-colors">
                 <item.icon size={22} strokeWidth={1.5} />
               </div>
@@ -265,7 +265,7 @@ export function ReviewsSection() {
           </div>
           
           {reviews.map((review, i) => (
-            <div key={i} className="p-8 bg-black/20 rounded-3xl group hover:border-primary transition-all duration-500 shadow-lg maroon-glow-border">
+            <div key={i} className="p-8 bg-black/20 rounded-3xl group hover:border-primary transition-all duration-500 shadow-lg primary-glow-border">
               <div className="flex gap-1 mb-5 text-primary/20 group-hover:text-primary transition-colors">
                 {[...Array(review.rating)].map((_, j) => <Star key={j} size={10} fill="currentColor" />)}
               </div>
@@ -375,11 +375,16 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h4 className="text-[10px] font-bold text-white/20 uppercase tracking-[0.3em] mb-6">Contact</h4>
-            <ul className="space-y-3 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
-              <li>hello@olipop.com</li>
-              <li>+1 (800) 555-JUICE</li>
-            </ul>
+            <h4 className="text-[10px] font-bold text-white/20 uppercase tracking-[0.3em] mb-6">Connect</h4>
+            <div className="flex gap-6 mt-2">
+               <a href="#" className="text-white/40 hover:text-primary transition-colors">
+                 <Github size={20} />
+               </a>
+               <ul className="space-y-3 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
+                <li>hello@olipop.com</li>
+                <li>+1 (800) 555-JUICE</li>
+              </ul>
+            </div>
           </div>
         </div>
         

@@ -40,13 +40,13 @@
   }
 }
 
-.maroon-glow-border {
+.primary-glow-border {
   border: 1px solid hsla(105, 21%, 67%, 0.3);
   box-shadow: 0 0 15px hsla(105, 21%, 67%, 0.1);
   transition: all 0.5s ease;
 }
 
-.maroon-glow-border:hover {
+.primary-glow-border:hover {
   border-color: hsla(105, 21%, 67%, 0.6);
   box-shadow: 0 0 25px hsla(105, 21%, 67%, 0.2);
 }
